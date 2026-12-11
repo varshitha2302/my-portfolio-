@@ -324,7 +324,6 @@ header {
     border-radius: 20px;
     font-size: 12px;
 }
-
 /* Education and Certificates */
 
 .education-card h3,
@@ -338,10 +337,51 @@ header {
     color: var(--text);
 }
 
-.note {
-    margin-top: 15px;
-    font-size: 13px;
+/* Certificate Cards */
+
+.certificate-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
 }
+
+.certificate-item {
+    background: #0b192a;
+    border: 1px solid #243a54;
+    border-radius: 10px;
+    padding: 22px;
+    transition: 0.3s ease;
+}
+
+.certificate-item:hover {
+    transform: translateY(-6px);
+    border-color: var(--cyan);
+    box-shadow: 0 8px 25px #00e5ff18;
+}
+
+.certificate-item h4 {
+    color: var(--cyan);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.certificate-item p {
+    color: var(--text);
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+.certificate-item strong {
+    color: white;
+}
+
+@media (max-width: 650px) {
+    .certificate-list {
+        grid-template-columns: 1fr;
+    }
+}
+
 
 /* Resume and Contact */
 
